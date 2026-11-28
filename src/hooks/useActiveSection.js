@@ -7,10 +7,12 @@ import { useEffect, useState } from 'react';
  */
 export function useActiveSection(ids) {
   const [activeId, setActiveId] = useState(ids[0] || '');
+  const idsKey = JSON.stringify(ids);
 
   useEffect(() => {
     if (!('IntersectionObserver' in window)) return undefined;
-    const elements = ids.map((id) => document.getElementById(id)).filter(Boolean);
+    const targetIds = JSON.parse(idsKey);
+    const elements = targetIds.map((id) => document.getElementById(id)).filter(Boolean);
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -22,7 +24,7 @@ export function useActiveSection(ids) {
     );
     elements.forEach((element) => observer.observe(element));
     return () => observer.disconnect();
-  }, [ids]);
+  }, [idsKey]);
 
   return activeId;
 }

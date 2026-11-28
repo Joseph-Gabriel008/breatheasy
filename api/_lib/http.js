@@ -329,7 +329,9 @@ export async function readJsonBody(request, limit = MAX_BODY_BYTES) {
  */
 export function getClientIp(request) {
   const forwarded =
-    getHeader(request, 'x-vercel-forwarded-for') || getHeader(request, 'x-forwarded-for');
+    getHeader(request, 'x-vercel-forwarded-for') ||
+    getHeader(request, 'x-nf-client-connection-ip') ||
+    getHeader(request, 'x-forwarded-for');
   const candidates = [
     forwarded?.split(',')[0],
     getHeader(request, 'x-real-ip'),
