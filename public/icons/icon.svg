@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">BreatheEasy app icon</title>
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <circle cx="256" cy="256" r="174" fill="#ccfbf1" opacity=".16"/>
+  <path d="M256 158c-46 0-83 37-83 83v88c0 27 22 49 49 49 24 0 43-17 47-40 5 23 23 40 47 40 27 0 49-22 49-49v-88c0-46-37-83-83-83Z" fill="#ecfeff"/>
+  <path d="M256 174v181M226 241c-17-6-28-19-32-36M286 241c17-6 28-19 32-36" fill="none" stroke="#0f766e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M118 157h93c34 0 34-43 3-43-16 0-25 8-29 18M132 190h132c36 0 36 45 2 45h-24" fill="none" stroke="#99f6e4" stroke-width="16" stroke-linecap="round"/>
+</svg>
